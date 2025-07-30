@@ -1,0 +1,2 @@
+# mockJsonServer
+For API automation

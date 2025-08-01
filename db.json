@@ -1,13 +1,76 @@
 {
   "posts": [
-    { "id": "1", "title": "a title", "views": 100,"author":"Abhijit Kasana" },
-    { "id": "2", "title": "another title", "views": 200,"author":"Anwesha Kasana" }
+    {
+      "id": "1",
+      "title": "a title",
+      "views": 100,
+      "author": "Abhijit Kasana"
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200,
+      "author": "Anwesha Kasana"
+    },
+    {
+      "id": "3",
+      "title": "BasketBall",
+      "views": 200,
+      "author": "Abir Mitra"
+    },
+    {
+      "id": "4",
+      "author": "Gublu",
+      "title": "freefire"
+    }
   ],
   "comments": [
-    { "id": "1", "text": "a comment about post 1", "postId": "1" },
-    { "id": "2", "text": "another comment about post 1", "postId": "1" }
+    {
+      "id": "1",
+      "text": "a comment about post 1",
+      "postId": "1"
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": "1"
+    }
   ],
-  "profile": {
-    "name": "typicode"
-  }
+  "profiles": [
+    {
+      "id": "2",
+      "profile": {
+        "name": "Bob",
+        "status": "active"
+      }
+    },
+    {
+      "id": "3",
+      "profile": {
+        "name": "Alice",
+        "status": "inactive"
+      }
+    },
+    {
+      "id": "4",
+      "profile": {
+        "name": "Charlie",
+        "status": "active"
+      }
+    },
+    {
+      "id": "5",
+      "profile": {
+        "name": "David",
+        "status": "active"
+      }
+    },
+    {
+      "id": "657f",
+      "profile": {
+        "name": "Jordan",
+        "status": "active"
+      }
+    }
+  ]
 }
